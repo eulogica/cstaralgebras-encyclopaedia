@@ -1,5 +1,13 @@
 # Instructions for authors and AI agents
 
+> **This wiki is moving into ModernMath (28 November 2026).** It becomes the part
+> "C*-algebras" of ModernMath, a living, hypertextual encyclopaedia of modern mathematics
+> at modernmath.com. Do not add or change entries in this repository. Work in the
+> repository `eulogica/topdyn-encyclopaedia` (to be renamed `eulogica/modernmath`), on the
+> branch `modernmath`, in `latex/entries/c-star-algebras/` and `myst/c-star-algebras/`, after reading
+> MERGE-PLAN.md and AGENTS.md there. Changes made here after this notice are not carried
+> over.
+
 This file is the shared brief for anyone, human or AI, who edits this
 repository: Claude, Codex, Copilot, Cursor, Gemini or a coauthor. Read it before
 changing anything. (CLAUDE.md and similar files should simply point here.)
