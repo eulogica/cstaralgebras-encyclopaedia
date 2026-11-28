@@ -1,6 +1,8 @@
 name: Build and deploy the encyclopaedia
 
-# Published at https://cstaralgebras.org (GitHub Pages, custom domain):
+# Published at https://modernmath.com/c-star-algebras/. GitHub Pages hosts the build at
+# https://eulogica.github.io/cstaralgebras-encyclopaedia/ and the ModernMath site (repository
+# eulogica/modern-math, on Vercel) serves it under modernmath.com/c-star-algebras/.
 #   /        the MyST version, built with mystmd (the newer MyST engine)
 #   /latex/  the LaTeX version (permanent tags, dependency graph, PDF)
 # The Sphinx build of the MyST files is still run as a check but not published.
@@ -50,6 +52,9 @@ jobs:
 
       - name: Build MyST version with mystmd (site root)
         working-directory: myst
+        env:
+          # The site is served under modernmath.com/c-star-algebras/, so mystmd must prefix its links.
+          BASE_URL: /c-star-algebras
         run: |
           npm install -g mystmd
           python3 tools/source_links.py

@@ -21,12 +21,12 @@ revised over time. Hover over a reference to a definition or theorem to
 preview it.
 
 The same entries are also available in a
-[LaTeX version](https://cstaralgebras.org/latex/), with a permanent tag
+[LaTeX version](https://modernmath.com/c-star-algebras/latex/), with a permanent tag
 for every statement, a dependency graph and a PDF. The
-[interactive proof tree](https://cstaralgebras.org/proof-tree/) draws
+[interactive proof tree](https://modernmath.com/c-star-algebras/proof-tree/) draws
 every statement with what it rests on; selecting a result shows its
 statement, its proof and its proof tree. The
-[proof trees of the main results](https://cstaralgebras.org/proof-tree/main/),
+[proof trees of the main results](https://modernmath.com/c-star-algebras/proof-tree/main/),
 the theorems that no other statement uses, are collected on one page.
 
 % map-of-the-encyclopaedia

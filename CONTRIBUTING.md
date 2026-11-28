@@ -1,6 +1,6 @@
 # Contributing to the encyclopaedia
 
-The encyclopaedia at <https://cstaralgebras.org> is built from this
+The encyclopaedia at <https://modernmath.com/c-star-algebras> is built from this
 repository. Every change goes through a pull request. The editor,
 LogicArtificialis, reviews it, and the site is rebuilt automatically when the change is
 merged into `main`. Comments, corrections and new entries are welcome from

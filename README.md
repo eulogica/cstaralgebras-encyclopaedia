@@ -1,9 +1,9 @@
 # C*-algebras
 
-**Website: <https://cstaralgebras.org>** (MyST version; the LaTeX version
-is at <https://cstaralgebras.org/latex/>, the interactive proof tree of
-all statements at <https://cstaralgebras.org/proof-tree/>, and the proof
-trees of the main results at <https://cstaralgebras.org/proof-tree/main/>).
+**Website: <https://modernmath.com/c-star-algebras>** (MyST version; the LaTeX version
+is at <https://modernmath.com/c-star-algebras/latex/>, the interactive proof tree of
+all statements at <https://modernmath.com/c-star-algebras/proof-tree/>, and the proof
+trees of the main results at <https://modernmath.com/c-star-algebras/proof-tree/main/>).
 Every page links to its source file in this repository. To propose a change,
 see [CONTRIBUTING.md](CONTRIBUTING.md).
 
@@ -59,7 +59,8 @@ myst build --html            # static site in myst/_build/html
 ```
 
 The GitHub workflow builds everything on every push and publishes the `main`
-branch to <https://cstaralgebras.org> through GitHub Pages: the mystmd
+branch to <https://modernmath.com/c-star-algebras> through GitHub Pages and the ModernMath site
+(repository `eulogica/modern-math`): the mystmd
 build at the root and the LaTeX build under `/latex/`.
 
 ## Contributing
