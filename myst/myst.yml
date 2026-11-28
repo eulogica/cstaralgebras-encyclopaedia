@@ -1,0 +1,44 @@
+# Configuration for the newer MyST engine (mystmd / Jupyter Book 2).
+# Sphinx ignores this file; mystmd ignores conf.py. Use either engine:
+#   myst start          # local preview at http://localhost:3000
+#   myst build --html   # static site in _build/html
+version: 1
+project:
+  title: C*-algebras
+  subtitle: A living, hypertextual encyclopaedia (prototype)
+  authors:
+    - name: LogicArtificialis
+  # The repository adds an "Edit this page" link to the GitHub source of every page.
+  github: https://github.com/eulogica/cstaralgebras-encyclopaedia
+  bibliography:
+    - ../references.bib
+  numbering:
+    enumerator: "%s"
+  toc:
+    - file: index.md
+    - file: entries/01-banach-algebras.md
+    - file: entries/02-cstar-algebras.md
+    - file: entries/03-commutative.md
+    - file: entries/04-positivity.md
+    - file: entries/05-ideals.md
+    - file: entries/06-von-neumann.md
+    - file: entries/07-representations.md
+    - file: entries/08-states.md
+    - file: entries/09-compact-operators.md
+    - file: entries/10-af-algebras.md
+    - file: entries/11-multipliers-extensions.md
+    - file: entries/12-completely-positive.md
+    - file: entries/13-tensor-products.md
+    - file: entries/14-cuntz-algebras.md
+  exclude:
+    - bibliography.md
+site:
+  template: book-theme
+  options:
+    # The editor's mark, from https://logicartificialis.org (see ../images/logicartificialis).
+    logo: ../images/logicartificialis/mark.svg
+    logo_alt: LogicArtificialis
+    favicon: ../images/logicartificialis/mark.ico
+    logo_text: C*-algebras
+    # Styles for the links after each statement (see tools/site_map.py).
+    style: ./encyclopaedia.css
